@@ -1,0 +1,9 @@
+{
+  "app": "Potepad",
+  "cipher": "AES-GCM-256",
+  "kdf": "PBKDF2-SHA256",
+  "updatedAt": "2026-12-17T07:44:04.666Z",
+  "salt": "cv6QbTLR+naiYTWoe6tqfg==",
+  "iv": "3Ax6J6rx60KsDWrL",
+  "ciphertext": "dEF+PmEDfFqKszZh+cEnqgSfyYVcCaT8EdUEY36D4F8YzAL9Ai/zMt3Jg4xaMw+2ZAxgQrYfFyH9eX5vjEqQcjap4zgALspEgREsb0WO4ExpGXD5OWKnR4dA80XvUGsioFM97Y2GHfhbAurawFq5mrbcHYv76hBObc+/aniyuWIY4S4qAbaKcxsIEqB9KOyMm162JulTXlaD"
+}
