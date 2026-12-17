@@ -2,8 +2,8 @@
   "app": "Potepad",
   "cipher": "AES-GCM-256",
   "kdf": "PBKDF2-SHA256",
-  "updatedAt": "2026-12-17T07:46:07.003Z",
-  "salt": "R8Fn5imowL4fIWh4AYyrrA==",
-  "iv": "Gh9+SC3PAhNeDGWr",
-  "ciphertext": "RCJZFmfruS0wCnYMD6jSQEGU+o/VoIWpNhLTNUJvI/oJ2SaUHlo3YTLE1Yu6GvgsfIqgcRJLkxgWFgasPu3+tGRKELST9+kyJ0b2V0FE8lyZI+wL9Nu8548JC52CmwL/fNfmc6np70gZT01HlC7s6sJJXudhEVdYKFKC8urJfnVZmyVfN/Jha5ZBF06sbKOTw4FcVRI53+AmSwJQQ2fLy4gq"
+  "updatedAt": "2026-12-17T07:46:11.849Z",
+  "salt": "cAbBsWj+g0QiOnzLDzyXMw==",
+  "iv": "M3xLZZYpVM6WKhw6",
+  "ciphertext": "jzloYoypbUPs9Lj8T5XjhUbuh/peBonQZf98IPjsWG1dM9Q9/2iNOHC8hiDtvXInGO7o8+KE+lGEc6cz2qI1ZipxK+Gn6KUYRhxxc1N3BaycBCtVDrMkk9Q+qo6NsOmIA6O4u6tXGchL2fhDmRGd4tnCO6iwjzIR0DmMFfxGTNVJL32zrclYOTe0aczYXKyG6hZg0Zj5J8Hfk2C25rCamTe8"
 }
